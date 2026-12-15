@@ -1,5 +1,23 @@
 # @graphql-mesh/transform-federation
 
+## 0.108.2
+
+### Patch Changes
+
+- [#10184](https://github.com/ardatan/graphql-mesh/pull/10184)
+  [`49a1281`](https://github.com/ardatan/graphql-mesh/commit/49a1281248b8f2f96c0234690e96397c2811e296)
+  Thanks [@ardatan](https://github.com/ardatan)! - dependencies updates:
+  - Updated dependency
+    [`@apollo/subgraph@^2.17.1` ↗︎](https://www.npmjs.com/package/@apollo/subgraph/v/2.17.1) (from
+    `^2.17.0`, in `dependencies`)
+
+- [#10184](https://github.com/ardatan/graphql-mesh/pull/10184)
+  [`49a1281`](https://github.com/ardatan/graphql-mesh/commit/49a1281248b8f2f96c0234690e96397c2811e296)
+  Thanks [@ardatan](https://github.com/ardatan)! - dependencies updates:
+  - Updated dependency
+    [`@apollo/subgraph@^2.17.1` ↗︎](https://www.npmjs.com/package/@apollo/subgraph/v/2.17.1) (from
+    `^2.17.0`, in `dependencies`)
+
 ## 0.108.1
 
 ### Patch Changes

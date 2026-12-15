@@ -1,5 +1,15 @@
 # @graphql-mesh/cli
 
+## 0.104.3
+
+### Patch Changes
+
+- [#10174](https://github.com/ardatan/graphql-mesh/pull/10174)
+  [`af34350`](https://github.com/ardatan/graphql-mesh/commit/af3435017526a0f31d6d74bd8aa9ee2bcf3398ff)
+  Thanks [@dependabot](https://github.com/apps/dependabot)! - dependencies updates:
+  - Updated dependency [`ws@^8.23.2` ↗︎](https://www.npmjs.com/package/ws/v/8.23.2) (from `^8.23.1`,
+    in `dependencies`)
+
 ## 0.104.2
 
 ### Patch Changes

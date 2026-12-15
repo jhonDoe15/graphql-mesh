@@ -1,5 +1,21 @@
 # @omnigraph/sql
 
+## 0.2.5
+
+### Patch Changes
+
+- [#10173](https://github.com/ardatan/graphql-mesh/pull/10173)
+  [`cf3e866`](https://github.com/ardatan/graphql-mesh/commit/cf3e866af96eda52e95fbfb4a354d0b6a73a925f)
+  Thanks [@dependabot](https://github.com/apps/dependabot)! - dependencies updates:
+  - Updated dependency [`mysql2@^3.26.6` ↗︎](https://www.npmjs.com/package/mysql2/v/3.26.6) (from
+    `^3.26.4`, in `dependencies`)
+- Updated dependencies
+  [[`cf3e866`](https://github.com/ardatan/graphql-mesh/commit/cf3e866af96eda52e95fbfb4a354d0b6a73a925f),
+  [`49a1281`](https://github.com/ardatan/graphql-mesh/commit/49a1281248b8f2f96c0234690e96397c2811e296),
+  [`49a1281`](https://github.com/ardatan/graphql-mesh/commit/49a1281248b8f2f96c0234690e96397c2811e296),
+  [`49a1281`](https://github.com/ardatan/graphql-mesh/commit/49a1281248b8f2f96c0234690e96397c2811e296)]:
+  - @graphql-mesh/transport-sql@0.3.0
+
 ## 0.2.4
 
 ### Patch Changes
